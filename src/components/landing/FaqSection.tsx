@@ -9,7 +9,7 @@ const faqs = [
   {
     question: 'How do my wedding guests receive and view the invitation?',
     answer:
-      'You receive your own unique, personalized link (such as Wedora.com/w/jagan-anu) and a custom QR code. You can share this link on WhatsApp, Instagram, iMessage, or email. When guests tap the link, it opens instantly in their browser with background music and full animations — no app download or login required.',
+      'You receive your own unique, personalized link (such as Wedora.com/w/john-alice) and a custom QR code. You can share this link on WhatsApp, Instagram, iMessage, or email. When guests tap the link, it opens instantly in their browser with background music and full animations — no app download or login required.',
   },
   {
     question: 'Can guests RSVP directly and choose their meal preferences?',

@@ -69,11 +69,11 @@ export default function CoupleDetailsPanel({
         <h4 className="text-xs font-semibold text-amber-800 uppercase tracking-wider">The Couple</h4>
         <div>
           <label className="block text-xs font-medium text-stone-600 mb-1">Groom&apos;s Name</label>
-          <input {...register('groomName')} className={inputClass} placeholder="e.g. Jagan" />
+          <input {...register('groomName')} className={inputClass} placeholder="e.g. John" />
         </div>
         <div>
           <label className="block text-xs font-medium text-stone-600 mb-1">Bride&apos;s Name</label>
-          <input {...register('brideName')} className={inputClass} placeholder="e.g. Anu" />
+          <input {...register('brideName')} className={inputClass} placeholder="e.g. Alice" />
         </div>
       </div>
 
@@ -114,7 +114,7 @@ export default function CoupleDetailsPanel({
         <p className="text-xs text-stone-400">Customize your unique wedding URL</p>
         <div className="flex items-center gap-1">
           <span className="text-xs text-stone-400 flex-shrink-0">/w/</span>
-          <input {...register('slug')} className={inputClass + ' flex-1'} placeholder="jagan-anu" />
+          <input {...register('slug')} className={inputClass + ' flex-1'} placeholder="john-alice" />
         </div>
         {errors.slug && <p className="text-xs text-red-600">{errors.slug.message}</p>}
       </div>

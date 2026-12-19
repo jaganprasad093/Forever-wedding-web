@@ -661,8 +661,8 @@ function BohoGallery({ photos }: { photos: Photo[] }) {
 
 /* ───────────────────────── MAIN COMPONENT ───────────────────────── */
 export default function SunsetBohoTemplate({ wedding }: { wedding: WeddingData }) {
-  const groom = wedding.groomName || 'Jagan Prasad'
-  const bride = wedding.brideName || 'Anu Mehta'
+  const groom = wedding.groomName || 'John Davis'
+  const bride = wedding.brideName || 'Alice Miller'
   const couple = `${groom} & ${bride}`
 
   const theme = wedding.theme || {

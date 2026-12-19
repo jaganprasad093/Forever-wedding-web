@@ -837,8 +837,8 @@ function RoyalGallery({ photos }: { photos: Photo[] }) {
    Obsidian luxury, gold filigree, burgundy curtains
    ────────────────────────────────────────────────────────── */
 export default function RoyalGoldTemplate({ wedding }: { wedding: WeddingData }) {
-  const groom = wedding.groomName || 'Jagan Singhania'
-  const bride = wedding.brideName || 'Anu Sharma'
+  const groom = wedding.groomName || 'John Sterling'
+  const bride = wedding.brideName || 'Alice Carter'
   const couple = `${groom} & ${bride}`
 
   const theme = wedding.theme || {
