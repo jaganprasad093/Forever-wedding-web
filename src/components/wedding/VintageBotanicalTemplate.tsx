@@ -609,8 +609,8 @@ function BotanicalGallery({ photos }: { photos: Photo[] }) {
 
 /* ───────────────────────── MAIN COMPONENT ───────────────────────── */
 export default function VintageBotanicalTemplate({ wedding }: { wedding: WeddingData }) {
-  const groom = wedding.groomName || 'Jagan Prasad'
-  const bride = wedding.brideName || 'Anu Nair'
+  const groom = wedding.groomName || 'John Parker'
+  const bride = wedding.brideName || 'Alice Reed'
   const couple = `${groom} & ${bride}`
 
   const theme = wedding.theme || {

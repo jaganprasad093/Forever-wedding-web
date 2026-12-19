@@ -598,8 +598,8 @@ function RajputanaGallery({ photos }: { photos: Photo[] }) {
 
 /* ───────────────────────── MAIN COMPONENT ───────────────────────── */
 export default function RajputanaPalaceTemplate({ wedding }: { wedding: WeddingData }) {
-  const groom = wedding.groomName || 'Jagan Prasad'
-  const bride = wedding.brideName || 'Anu Singhania'
+  const groom = wedding.groomName || 'John Mercer'
+  const bride = wedding.brideName || 'Alice Clarke'
   const couple = `${groom} & ${bride}`
 
   const theme = wedding.theme || {

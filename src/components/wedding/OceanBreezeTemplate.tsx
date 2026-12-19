@@ -636,8 +636,8 @@ function OceanGallery({ photos }: { photos: Photo[] }) {
 
 /* ───────────────────────── MAIN COMPONENT ───────────────────────── */
 export default function OceanBreezeTemplate({ wedding }: { wedding: WeddingData }) {
-  const groom = wedding.groomName || 'Jagan Prasad'
-  const bride = wedding.brideName || 'Anu Nair'
+  const groom = wedding.groomName || 'John Evans'
+  const bride = wedding.brideName || 'Alice Brooks'
   const couple = `${groom} & ${bride}`
 
   const theme = wedding.theme || {

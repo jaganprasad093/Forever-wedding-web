@@ -460,7 +460,7 @@ export default function HeroSection() {
               <Share2 className="w-4 h-4" />
             </div>
             <div className="text-left">
-              <p className="text-xs font-semibold text-stone-800">Wedora.com/w/jagan-anu</p>
+              <p className="text-xs font-semibold text-stone-800">Wedora.com/w/john-alice</p>
               <p className="text-[11px] text-amber-700 font-medium !mt-0.5">Ready for WhatsApp 1-tap</p>
             </div>
           </motion.div>
@@ -570,7 +570,7 @@ export default function HeroSection() {
                   </span>
 
                   <h2 className={`font-serif text-[2.25rem] min-[400px]:text-5xl sm:text-6xl md:text-7xl font-normal ${activeTheme.textColor} !mb-3 sm:!mb-5 tracking-tight leading-tight`}>
-                    Jagan <span className={`italic font-light ${activeTheme.goldAccent}`}>&amp;</span> Anu
+                    John <span className={`italic font-light ${activeTheme.goldAccent}`}>&amp;</span> Alice
                   </h2>
 
                   <p className={`text-[10px] min-[400px]:text-[11px] sm:text-sm font-medium ${activeTheme.subColor} !mb-6 sm:!mb-8 tracking-[0.12em] sm:tracking-widest uppercase leading-relaxed max-w-xs sm:max-w-md`}>

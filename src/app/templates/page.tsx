@@ -140,9 +140,9 @@ function TemplateCard({
             Wedding Invitation
           </p>
           <div className={`w-16 h-px ${style.rule} opacity-30 !mb-5`} />
-          <h3 className={`font-serif text-3xl sm:text-4xl font-medium ${style.text} leading-tight`}>Jagan</h3>
+          <h3 className={`font-serif text-3xl sm:text-4xl font-medium ${style.text} leading-tight`}>John</h3>
           <p className={`font-serif text-xl ${style.text} opacity-60 !my-1.5`}>&amp;</p>
-          <h3 className={`font-serif text-3xl sm:text-4xl font-medium ${style.text} leading-tight !mb-5`}>Anu</h3>
+          <h3 className={`font-serif text-3xl sm:text-4xl font-medium ${style.text} leading-tight !mb-5`}>Alice</h3>
           <div className={`w-16 h-px ${style.rule} opacity-30 !mb-4`} />
           <p className={`text-xs ${style.text} opacity-60 tracking-wider`}>12 December 2026</p>
           <p className={`text-xs ${style.text} opacity-50 !mt-1`}>Thrissur, Kerala</p>

@@ -658,8 +658,8 @@ function ProgramRow({ ev, i }: { ev: WeddingEvent; i: number }) {
    Editorial ivory: Swiss typography with a champagne-gold accent
    ────────────────────────────────────────────────────────── */
 export default function MinimalWhiteTemplate({ wedding }: { wedding: WeddingData }) {
-  const groom = wedding.groomName || 'Jagan Roy'
-  const bride = wedding.brideName || 'Anu Mehta'
+  const groom = wedding.groomName || 'John Roy'
+  const bride = wedding.brideName || 'Alice Bennett'
   const couple = `${groom} & ${bride}`
 
   const coverPhoto = wedding.gallery?.find((g) => g.isCover) || wedding.gallery?.[0]
